@@ -5958,6 +5958,25 @@ body.embed-mode.explore-page-active .graph-legend {
   }
 }
 
+body.embed-mode.explore-page-active .graph-layer-panel {
+  max-width: calc(100% - 28px);
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  justify-content: flex-start;
+}
+body.embed-mode .graph-layer-panel .view-button {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+body.embed-mode .graph-layer-panel .network-type-label {
+  display: none;
+}
+@media (max-width: 760px) {
+  body.embed-mode.explore-page-active .graph-layer-panel {
+    max-width: calc(100% - 16px);
+  }
+}
+
 </style>
 
 ```{r app, echo=FALSE}
