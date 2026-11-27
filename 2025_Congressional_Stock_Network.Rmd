@@ -5979,6 +5979,19 @@ body.embed-mode .graph-layer-panel .network-type-label {
 
 </style>
 
+<script>
+if (new URLSearchParams(location.search).get('theme') === 'dark') {
+  document.documentElement.classList.add('report-dark');
+}
+</script>
+<style>
+html.report-dark { color-scheme: dark; background: #181a1b; }
+html.report-dark body {
+  filter: invert(.91) hue-rotate(180deg);
+  background: #f7f7f7;
+}
+</style>
+
 ```{r app, echo=FALSE}
 committee_status_html <- if (
   has_committee_file &&
